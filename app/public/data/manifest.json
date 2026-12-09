@@ -1,55 +1,6 @@
 {
-  "updatedAt": "2026-12-08T21:59:00.880Z",
+  "updatedAt": "2026-12-09T06:52:13.536Z",
   "files": [
-    {
-      "name": "2026-11-08_98R.json",
-      "date": "2026-11-08",
-      "fuel": "98R",
-      "hash": "59d05c5237e3",
-      "size": 283226
-    },
-    {
-      "name": "2026-11-08_BDL.json",
-      "date": "2026-11-08",
-      "fuel": "BDL",
-      "hash": "b3880bf6294c",
-      "size": 176907
-    },
-    {
-      "name": "2026-11-08_DSL.json",
-      "date": "2026-11-08",
-      "fuel": "DSL",
-      "hash": "d24b41d63bb6",
-      "size": 268837
-    },
-    {
-      "name": "2026-11-08_E85.json",
-      "date": "2026-11-08",
-      "fuel": "E85",
-      "hash": "9d014cf878af",
-      "size": 5064
-    },
-    {
-      "name": "2026-11-08_LPG.json",
-      "date": "2026-11-08",
-      "fuel": "LPG",
-      "hash": "c7dd746d0267",
-      "size": 15794
-    },
-    {
-      "name": "2026-11-08_PUP.json",
-      "date": "2026-11-08",
-      "fuel": "PUP",
-      "hash": "c35ed42ae46c",
-      "size": 207934
-    },
-    {
-      "name": "2026-11-08_ULP.json",
-      "date": "2026-11-08",
-      "fuel": "ULP",
-      "hash": "7cfb31aec6e9",
-      "size": 367309
-    },
     {
       "name": "2026-11-09_98R.json",
       "date": "2026-11-09",
@@ -1524,50 +1475,50 @@
       "name": "2026-12-09_98R.json",
       "date": "2026-12-09",
       "fuel": "98R",
-      "hash": "837ec64cc330",
-      "size": 283913
+      "hash": "58c7a6e61ab4",
+      "size": 284124
     },
     {
       "name": "2026-12-09_BDL.json",
       "date": "2026-12-09",
       "fuel": "BDL",
-      "hash": "743bfc84c86e",
-      "size": 177243
+      "hash": "b96817c7f6bd",
+      "size": 177324
     },
     {
       "name": "2026-12-09_DSL.json",
       "date": "2026-12-09",
       "fuel": "DSL",
-      "hash": "4972ebef5c96",
-      "size": 269519
+      "hash": "f96164a19a32",
+      "size": 269748
     },
     {
       "name": "2026-12-09_E85.json",
       "date": "2026-12-09",
       "fuel": "E85",
-      "hash": "468fde0adae3",
-      "size": 5054
+      "hash": "b1e715fd33cf",
+      "size": 5064
     },
     {
       "name": "2026-12-09_LPG.json",
       "date": "2026-12-09",
       "fuel": "LPG",
-      "hash": "43f6dd52eaa5",
-      "size": 15780
+      "hash": "c666f099bb7c",
+      "size": 15805
     },
     {
       "name": "2026-12-09_PUP.json",
       "date": "2026-12-09",
       "fuel": "PUP",
-      "hash": "ce097e2f271f",
-      "size": 209807
+      "hash": "897ecfcbe5ed",
+      "size": 209942
     },
     {
       "name": "2026-12-09_ULP.json",
       "date": "2026-12-09",
       "fuel": "ULP",
-      "hash": "e8d1c72f3faf",
-      "size": 367956
+      "hash": "e1456d32755a",
+      "size": 368241
     }
   ]
 }
