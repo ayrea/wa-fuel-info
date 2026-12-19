@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:30:47.323Z",
+  "updatedAt": "2026-12-19T19:54:15.163Z",
   "files": [
     {
       "name": "2026-11-19_98R.json",
@@ -1519,6 +1519,55 @@
       "fuel": "ULP",
       "hash": "56ca713fbebb",
       "size": 367527
+    },
+    {
+      "name": "2026-12-20_98R.json",
+      "date": "2026-12-20",
+      "fuel": "98R",
+      "hash": "4efc1de93265",
+      "size": 283533
+    },
+    {
+      "name": "2026-12-20_BDL.json",
+      "date": "2026-12-20",
+      "fuel": "BDL",
+      "hash": "b3db4a20f32f",
+      "size": 176998
+    },
+    {
+      "name": "2026-12-20_DSL.json",
+      "date": "2026-12-20",
+      "fuel": "DSL",
+      "hash": "45a5df379330",
+      "size": 269212
+    },
+    {
+      "name": "2026-12-20_E85.json",
+      "date": "2026-12-20",
+      "fuel": "E85",
+      "hash": "eca1b87b625b",
+      "size": 5046
+    },
+    {
+      "name": "2026-12-20_LPG.json",
+      "date": "2026-12-20",
+      "fuel": "LPG",
+      "hash": "ab924d1df895",
+      "size": 15760
+    },
+    {
+      "name": "2026-12-20_PUP.json",
+      "date": "2026-12-20",
+      "fuel": "PUP",
+      "hash": "d78b24679e15",
+      "size": 209499
+    },
+    {
+      "name": "2026-12-20_ULP.json",
+      "date": "2026-12-20",
+      "fuel": "ULP",
+      "hash": "6c0c6f84a54c",
+      "size": 367503
     }
   ]
 }
